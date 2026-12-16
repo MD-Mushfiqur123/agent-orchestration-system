@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 30 days of delivery. Refunds up to $100 are auto-approved. Refunds above $100 require manager approval. Damaged items receive a full refund including shipping."
+  },
+  {
+    "title": "Shipping Policy",
+    "content": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days. Free standard shipping on orders over $50. International shipping available for an additional fee."
+  },
+  {
+    "title": "Return Policy",
+    "content": "Items can be returned within 14 days of delivery in original condition. Return shipping is free for defective items. Customer pays return shipping for non-defective returns."
+  },
+  {
+    "title": "Order Cancellation",
+    "content": "Orders can be cancelled before they are shipped. Once an order is shipped, it cannot be cancelled but can be returned. Contact support to cancel an order."
+  },
+  {
+    "title": "Warranty Information",
+    "content": "All electronics come with a 1-year manufacturer warranty. Accessories have a 90-day warranty. Warranty covers manufacturing defects, not accidental damage."
+  },
+  {
+    "title": "Contact Information",
+    "content": "Customer support is available 24/7 via email at support@example.com or phone at 1-800-555-0199. Live chat is available on the website from 9 AM to 9 PM EST."
+  },
+  {
+    "title": "Escalation Process",
+    "content": "Issues that cannot be resolved by front-line support should be escalated to a supervisor. Refunds over $500, legal threats, and media complaints require immediate escalation to management."
+  }
+]
